@@ -1,0 +1,494 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Testing Panel — Prowider</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="189a25285214cfc4===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'info': '#4338CA',
+        'on-info': '#FFFFFF',
+        'info-container': '#E0E7FF',
+        'on-info-container': '#312E81',
+        'light-primary': '#3525CD',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4F46E5',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#58579B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E2DFFF',
+        'light-on-secondary-container': '#140F54',
+        'light-tertiary': '#7E3000',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDBCC',
+        'light-on-tertiary-container': '#351000',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF8FF',
+        'light-on-background': '#1B1B24',
+        'light-surface': '#FCF8FF',
+        'light-surface-dim': '#DCD8E5',
+        'light-surface-bright': '#FCF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F2FF',
+        'light-surface-container': '#F0ECF9',
+        'light-surface-container-high': '#EAE6F4',
+        'light-surface-container-highest': '#E4E1EE',
+        'light-on-surface': '#1B1B24',
+        'light-surface-variant': '#E3E0F4',
+        'light-on-surface-variant': '#464555',
+        'light-outline': '#777587',
+        'light-outline-variant': '#C7C4D8',
+        'light-inverse-surface': '#302F39',
+        'light-inverse-on-surface': '#F3EFFC',
+        'light-inverse-primary': '#C3C0FF',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#C3C0FF',
+        'dark-on-primary': '#1D00A5',
+        'dark-primary-container': '#4F46E5',
+        'dark-on-primary-container': '#DAD7FF',
+        'dark-secondary': '#C3C0FF',
+        'dark-on-secondary': '#2A276A',
+        'dark-secondary-container': '#413F82',
+        'dark-on-secondary-container': '#B0AEF9',
+        'dark-tertiary': '#FFB695',
+        'dark-on-tertiary': '#571F00',
+        'dark-tertiary-container': '#A44100',
+        'dark-on-tertiary-container': '#FFD2BE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#13121B',
+        'dark-on-background': '#E4E1EE',
+        'dark-surface': '#13121B',
+        'dark-surface-dim': '#13121B',
+        'dark-surface-bright': '#393842',
+        'dark-surface-container-lowest': '#0E0D16',
+        'dark-surface-container-low': '#1B1B24',
+        'dark-surface-container': '#1F1F28',
+        'dark-surface-container-high': '#2A2933',
+        'dark-surface-container-highest': '#35343E',
+        'dark-on-surface': '#E4E1EE',
+        'dark-surface-variant': '#464555',
+        'dark-on-surface-variant': '#C7C4D8',
+        'dark-outline': '#918FA1',
+        'dark-outline-variant': '#464555',
+        'dark-inverse-surface': '#E4E1EE',
+        'dark-inverse-on-surface': '#302F39',
+        'dark-inverse-primary': '#4D44E3',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Top Navigation Shell -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant sticky top-0 z-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-6">
+          <a href="../dashboard/ProviderDashboard.html" class="flex items-center gap-2.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded">
+            <div class="w-7 h-7 rounded bg-light-primary-container flex items-center justify-center text-light-on-primary-container">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">hub</span>
+            </div>
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Prowider</span>
+          </a>
+
+          <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-1">
+            <a href="../request-service/CustomerEnquiry.html" class="px-3 py-1.5 rounded text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Request Service</span>
+            </a>
+            <a href="../dashboard/ProviderDashboard.html" class="px-3 py-1.5 rounded text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Provider Dashboard</span>
+            </a>
+            <a href="../test-tools/TestingPanel.html" aria-current="page" class="px-3 py-1.5 rounded bg-light-surface-container-low text-light-primary font-label text-label-lg">
+              <span data-design-text-token="label-lg">Test Tools</span>
+            </a>
+          </nav>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <span data-design-text-token="mono-sm" class="hidden sm:inline-flex items-center px-2.5 py-1 rounded bg-light-surface-container text-light-on-surface-variant font-mono text-mono-sm">/test-tools</span>
+          <a href="../admin-login/AdminLogin.html" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">lock_open</span>
+            <span data-design-text-token="label-md">Admin Session</span>
+          </a>
+        </div>
+      </div>
+      <!-- Mobile Nav Row -->
+      <nav aria-label="Mobile navigation" class="md:hidden border-t border-light-outline-variant px-4 py-2 flex items-center gap-2 overflow-x-auto">
+        <a href="../request-service/CustomerEnquiry.html" class="px-3 py-1 rounded text-light-on-surface-variant font-label text-label-md whitespace-nowrap">Request Service</a>
+        <a href="../dashboard/ProviderDashboard.html" class="px-3 py-1 rounded text-light-on-surface-variant font-label text-label-md whitespace-nowrap">Dashboard</a>
+        <a href="../test-tools/TestingPanel.html" aria-current="page" class="px-3 py-1 rounded bg-light-surface-container-low text-light-primary font-label text-label-md whitespace-nowrap">Test Tools</a>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col gap-8">
+
+      <!-- Page Header -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div class="flex flex-col gap-1">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Testing &amp; Operations Panel</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Simulate concurrent lead bursts, payment webhooks, and retry failed allocations or notifications.</p>
+        </div>
+        <button type="button" onclick="clearResults()" data-component-id="button-destructive" data-component-type="button" data-component-variant="destructive" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-light-error-container border border-light-error text-light-on-error-container font-label text-label-lg hover:bg-light-error hover:text-light-on-error transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">delete_sweep</span>
+          <span data-design-text-token="label-lg">Clear Results</span>
+        </button>
+      </div>
+
+      <!-- Top Action Grid: Lead Burst + Webhook Simulation + Retry Controls -->
+      <section class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
+
+        <!-- 1. Simultaneous Lead Generator -->
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col justify-between gap-4">
+          <div class="flex flex-col gap-1">
+            <div class="flex items-center justify-between gap-2">
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Generate Test Leads</h2>
+              <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">bolt</span>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Dispatch simultaneous enquiries to test round-robin allocation and quota locks.</p>
+          </div>
+          <div class="grid grid-cols-3 gap-2">
+            <button type="button" onclick="generateLeads(1)" class="px-3 py-2 rounded bg-light-primary-container text-light-on-primary-container font-label text-label-md hover:bg-light-primary transition-colors duration-state-change">
+              <span data-design-text-token="label-md">1 Lead</span>
+            </button>
+            <button type="button" onclick="generateLeads(10)" class="px-3 py-2 rounded bg-light-primary-container text-light-on-primary-container font-label text-label-md hover:bg-light-primary transition-colors duration-state-change">
+              <span data-design-text-token="label-md">10 Leads</span>
+            </button>
+            <button type="button" onclick="generateLeads(20)" class="px-3 py-2 rounded bg-light-primary-container text-light-on-primary-container font-label text-label-md hover:bg-light-primary transition-colors duration-state-change">
+              <span data-design-text-token="label-md">20 Leads</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- 2. Webhook & Payment Simulator -->
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col justify-between gap-4">
+          <div class="flex flex-col gap-1">
+            <div class="flex items-center justify-between gap-2">
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Payment &amp; Webhooks</h2>
+              <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">webhook</span>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Trigger billing events and verify idempotency and HMAC signature checks.</p>
+          </div>
+          <div class="grid grid-cols-2 gap-2">
+            <button type="button" onclick="simulateWebhook(&#39;payment_success&#39;)" class="px-3 py-2 rounded bg-success-container text-on-success-container font-label text-label-md hover:opacity-90 transition-opacity duration-state-change">
+              <span data-design-text-token="label-md">Payment Success</span>
+            </button>
+            <button type="button" onclick="simulateWebhook(&#39;payment_failed&#39;)" class="px-3 py-2 rounded bg-light-error-container text-light-on-error-container font-label text-label-md hover:opacity-90 transition-opacity duration-state-change">
+              <span data-design-text-token="label-md">Payment Failed</span>
+            </button>
+            <button type="button" onclick="simulateWebhook(&#39;duplicate_webhook&#39;)" class="px-3 py-2 rounded bg-warning-container text-on-warning-container font-label text-label-md hover:opacity-90 transition-opacity duration-state-change">
+              <span data-design-text-token="label-md">Duplicate Event</span>
+            </button>
+            <button type="button" onclick="simulateWebhook(&#39;invalid_signature&#39;)" class="px-3 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Invalid Signature</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- 3. Recovery & Retry Controls -->
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col justify-between gap-4">
+          <div class="flex flex-col gap-1">
+            <div class="flex items-center justify-between gap-2">
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Retry Queue</h2>
+              <span class="material-symbols-outlined text-[18px] text-warning" aria-hidden="true">replay</span>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Re-process stalled lead allocations and undelivered provider notifications.</p>
+          </div>
+          <div class="flex flex-col gap-2">
+            <button type="button" onclick="retryAction(&#39;allocations&#39;)" class="w-full px-3 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low flex items-center justify-between transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Retry Failed Allocations</span>
+              <span id="pending-count-pill" class="px-2 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm tabular-nums">3</span>
+            </button>
+            <button type="button" onclick="retryAction(&#39;notifications&#39;)" class="w-full px-3 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low flex items-center justify-between transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Retry Failed Notifications</span>
+              <span id="notif-count-pill" class="px-2 py-0.5 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm tabular-nums">2</span>
+            </button>
+          </div>
+        </article>
+      </section>
+
+      <!-- Middle Row: Provider Quotas & Pending Allocations -->
+      <section class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch">
+
+        <!-- Provider Quotas Table -->
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col">
+          <header class="px-5 py-4 border-b border-light-outline-variant flex items-center justify-between gap-2">
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Provider Quotas</h2>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">8 Providers</span>
+          </header>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                <tr>
+                  <th scope="col" class="px-4 py-2.5 font-label text-label-md text-light-on-surface-variant">Provider</th>
+                  <th scope="col" class="px-4 py-2.5 font-label text-label-md text-light-on-surface-variant">Received</th>
+                  <th scope="col" class="px-4 py-2.5 font-label text-label-md text-light-on-surface-variant">Remaining</th>
+                  <th scope="col" class="px-4 py-2.5 font-label text-label-md text-light-on-surface-variant">Status</th>
+                </tr>
+              </thead>
+              <tbody id="quota-tbody" class="divide-y divide-light-outline-variant"></tbody>
+            </table>
+          </div>
+        </article>
+
+        <!-- Pending Allocations Queue -->
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col">
+          <header class="px-5 py-4 border-b border-light-outline-variant flex items-center justify-between gap-2">
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Pending Allocations</h2>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">Queue</span>
+          </header>
+          <div id="pending-list" class="divide-y divide-light-outline-variant flex-1"></div>
+          <div id="pending-empty" hidden class="p-8 flex-1 flex flex-col items-center justify-center text-center gap-1.5">
+            <span class="material-symbols-outlined text-[24px] text-success" aria-hidden="true">task_alt</span>
+            <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">No pending allocations</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">All queued leads have been assigned.</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- Operation Results & Error Log -->
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+        <header class="px-5 py-4 border-b border-light-outline-variant flex items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Operation Results &amp; Error Log</h2>
+          </div>
+          <span id="log-count" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">4 events</span>
+        </header>
+
+        <div id="log-list" class="divide-y divide-light-outline-variant"></div>
+
+        <div id="log-empty" hidden class="px-6 py-10 flex flex-col items-center justify-center text-center gap-1.5">
+          <span class="material-symbols-outlined text-[24px] text-light-outline" aria-hidden="true">terminal</span>
+          <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Operation log cleared</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Run a lead burst or webhook simulation above to inspect results.</p>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    const quotaData = [
+      { name: "Apex Home Services", received: 8, quota: 10, status: "Active" },
+      { name: "MetroCare Solutions", received: 10, quota: 10, status: "Quota Full" },
+      { name: "SwiftFix Technicians", received: 7, quota: 10, status: "Active" },
+      { name: "UrbanGrid Repairs", received: 9, quota: 10, status: "Active" },
+      { name: "PrimeLine Utilities", received: 6, quota: 10, status: "Active" },
+      { name: "CrestView Maintenance", received: 5, quota: 10, status: "Paused" },
+      { name: "Veritas Field Ops", received: 10, quota: 10, status: "Quota Full" },
+      { name: "Horizon Service Co.", received: 3, quota: 10, status: "Active" }
+    ];
+
+    let pendingQueue = [
+      { id: "#LD-2062", customer: "Vikramaditya Rao", service: "Service 3", reason: "Service 3 providers at 10/10 quota" },
+      { id: "#LD-2059", customer: "Kavita Kulkarni", service: "Service 3", reason: "Service 3 providers at 10/10 quota" },
+      { id: "#LD-2054", customer: "Tanvi Bhatia", service: "Service 3", reason: "Timeout during provider lock" }
+    ];
+
+    let opLogs = [
+      { time: "17:22:41", type: "success", title: "POST /api/leads/batch (10)", detail: "9 leads allocated across 5 providers; 1 queued to pending." },
+      { time: "17:21:18", type: "error", title: "POST /api/webhooks/stripe — 401 Invalid Signature", detail: "Rejected webhook payload: HMAC-SHA256 mismatch on stripe-signature header." },
+      { time: "17:20:05", type: "warning", title: "POST /api/webhooks/stripe — 200 Duplicate Ignored", detail: "Event evt_3Q9x2L already processed; idempotency key matched." },
+      { time: "17:18:52", type: "success", title: "POST /api/webhooks/stripe — invoice.paid", detail: "Subscription renewed for Apex Home Services (Monthly Quota: 10)." }
+    ];
+
+    function renderQuotas() {
+      document.getElementById('quota-tbody').innerHTML = quotaData.map(q => {
+        const rem = q.quota - q.received;
+        const badge = q.status === 'Active'
+          ? 'bg-success-container text-on-success-container'
+          : (q.status === 'Quota Full' ? 'bg-warning-container text-on-warning-container' : 'bg-light-error-container text-light-on-error-container');
+        return `
+          <tr>
+            <td class="px-4 py-2.5 font-title text-title-md text-light-on-surface">${q.name}</td>
+            <td class="px-4 py-2.5 font-mono text-mono-sm text-light-on-surface tabular-nums">${q.received}/${q.quota}</td>
+            <td class="px-4 py-2.5 font-mono text-mono-sm text-light-on-surface-variant tabular-nums">${rem}</td>
+            <td class="px-4 py-2.5"><span class="px-2 py-0.5 rounded-full font-label text-label-sm ${badge}">${q.status}</span></td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function renderPending() {
+      const list = document.getElementById('pending-list');
+      const empty = document.getElementById('pending-empty');
+      document.getElementById('pending-count-pill').textContent = String(pendingQueue.length);
+
+      if (pendingQueue.length === 0) {
+        list.innerHTML = '';
+        empty.hidden = false;
+      } else {
+        empty.hidden = true;
+        list.innerHTML = pendingQueue.map(item => `
+          <div class="px-5 py-3.5 flex items-center justify-between gap-4">
+            <div class="flex flex-col gap-0.5">
+              <div class="flex items-center gap-2">
+                <span class="font-mono text-mono-sm text-light-primary">${item.id}</span>
+                <span class="font-title text-title-md text-light-on-surface">${item.customer}</span>
+                <span class="px-2 py-0.5 rounded bg-light-surface-container font-label text-label-sm text-light-on-surface-variant">${item.service}</span>
+              </div>
+              <span class="font-body text-body-sm text-light-on-surface-variant">${item.reason}</span>
+            </div>
+            <span class="px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm shrink-0">Pending</span>
+          </div>
+        `).join('');
+      }
+    }
+
+    function renderLogs() {
+      const list = document.getElementById('log-list');
+      const empty = document.getElementById('log-empty');
+      document.getElementById('log-count').textContent = `${opLogs.length} events`;
+
+      if (opLogs.length === 0) {
+        list.innerHTML = '';
+        empty.hidden = false;
+      } else {
+        empty.hidden = true;
+        list.innerHTML = opLogs.map(log => {
+          const pill = log.type === 'success'
+            ? 'bg-success-container text-on-success-container'
+            : (log.type === 'error' ? 'bg-light-error-container text-light-on-error-container' : 'bg-warning-container text-on-warning-container');
+          const label = log.type === 'success' ? 'OK' : (log.type === 'error' ? 'ERROR' : 'WARN');
+          return `
+            <div class="px-5 py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div class="flex items-start gap-3">
+                <span class="px-2 py-0.5 rounded font-label text-label-sm shrink-0 mt-0.5 ${pill}">${label}</span>
+                <div class="flex flex-col gap-0.5">
+                  <span class="font-mono text-mono-md text-light-on-surface">${log.title}</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant">${log.detail}</span>
+                </div>
+              </div>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums shrink-0">${log.time}</span>
+            </div>
+          `;
+        }).join('');
+      }
+    }
+
+    function addLog(type, title, detail) {
+      const time = new Date().toTimeString().slice(0, 8);
+      opLogs.unshift({ time, type, title, detail });
+      renderLogs();
+    }
+
+    function generateLeads(count) {
+      addLog('success', `POST /api/leads/batch (${count})`, `Dispatched ${count} concurrent test enquiries. Distribution engine processed round-robin locks.`);
+    }
+
+    function simulateWebhook(kind) {
+      if (kind === 'payment_success') addLog('success', 'POST /api/webhooks/stripe — invoice.paid', 'Simulated successful payment; provider quota reset to 10/10.');
+      if (kind === 'payment_failed') addLog('error', 'POST /api/webhooks/stripe — invoice.payment_failed', 'Simulated failed charge; provider CrestView Maintenance marked Past Due.');
+      if (kind === 'duplicate_webhook') addLog('warning', 'POST /api/webhooks/stripe — 200 Duplicate Ignored', 'Duplicate webhook event ID detected and safely skipped.');
+      if (kind === 'invalid_signature') addLog('error', 'POST /api/webhooks/stripe — 401 Invalid Signature', 'Simulated tampered payload rejected by HMAC verification.');
+    }
+
+    function retryAction(kind) {
+      if (kind === 'allocations') {
+        pendingQueue = [];
+        renderPending();
+        addLog('success', 'POST /api/allocations/retry', 'Re-processed pending queue; all eligible leads allocated.');
+      } else {
+        document.getElementById('notif-count-pill').textContent = '0';
+        addLog('success', 'POST /api/notifications/retry', 'Resent 2 failed SMS/WhatsApp provider notifications.');
+      }
+    }
+
+    function clearResults() {
+      opLogs = [];
+      renderLogs();
+    }
+
+    renderQuotas();
+    renderPending();
+    renderLogs();
+  </script>
+
+
+</body></html>

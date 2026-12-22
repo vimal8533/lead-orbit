@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Badge — Prowider Design System</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body p-8 max-w-5xl mx-auto">
+
+  <header class="mb-12 border-b border-light-outline-variant pb-6">
+    <h1 class="font-headline text-headline-lg text-light-on-surface mb-2" data-design-text-token="headline-lg">Badge</h1>
+    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+      Semantic status pills and count indicators for lead allocation, provider subscription state, and webhook verification.
+    </p>
+  </header>
+
+  <section class="mb-12">
+    <h2 class="font-headline text-headline-md text-light-on-surface mb-2" data-design-text-token="headline-md">status variants</h2>
+    <p class="font-body text-body-sm text-light-on-surface-variant mb-6" data-design-text-token="body-sm">
+      Always pair semantic color with a concise status word.
+    </p>
+    <div class="flex flex-wrap items-center gap-4">
+      <!-- COMPONENT: badge-success -->
+      <span
+        data-component-id="badge-success"
+        data-component-type="badge"
+        data-component-variant="success"
+        role="status"
+        class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm"
+      >
+        <span data-design-text-token="label-sm">Allocated</span>
+      </span>
+
+      <!-- COMPONENT: badge-warning -->
+      <span
+        data-component-id="badge-warning"
+        data-component-type="badge"
+        data-component-variant="warning"
+        role="status"
+        class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm"
+      >
+        <span data-design-text-token="label-sm">Pending Allocation</span>
+      </span>
+
+      <!-- COMPONENT: badge-error -->
+      <span
+        data-component-id="badge-error"
+        data-component-type="badge"
+        data-component-variant="error"
+        role="status"
+        class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm"
+      >
+        <span data-design-text-token="label-sm">Payment Failed</span>
+      </span>
+
+      <!-- COMPONENT: badge-info -->
+      <span
+        data-component-id="badge-info"
+        data-component-type="badge"
+        data-component-variant="status"
+        role="status"
+        class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-info-container text-on-info-container font-label text-label-sm"
+      >
+        <span data-design-text-token="label-sm">Service 1</span>
+      </span>
+
+      <!-- COMPONENT: badge-numeric -->
+      <span
+        data-component-id="badge-numeric"
+        data-component-type="badge"
+        data-component-variant="numeric"
+        role="status"
+        class="inline-flex items-center justify-center min-w-[22px] px-1.5 py-0.5 rounded-full bg-light-surface-container-high text-light-on-surface font-label text-label-sm tabular-nums"
+      >
+        <span data-design-text-token="label-sm">8</span>
+      </span>
+    </div>
+  </section>
+
+</body>
+</html>

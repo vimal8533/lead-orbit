@@ -1,0 +1,524 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Provider Dashboard — Prowider</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="189a25285214cfc4===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'info': '#4338CA',
+        'on-info': '#FFFFFF',
+        'info-container': '#E0E7FF',
+        'on-info-container': '#312E81',
+        'light-primary': '#3525CD',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4F46E5',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#58579B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E2DFFF',
+        'light-on-secondary-container': '#140F54',
+        'light-tertiary': '#7E3000',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDBCC',
+        'light-on-tertiary-container': '#351000',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF8FF',
+        'light-on-background': '#1B1B24',
+        'light-surface': '#FCF8FF',
+        'light-surface-dim': '#DCD8E5',
+        'light-surface-bright': '#FCF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F2FF',
+        'light-surface-container': '#F0ECF9',
+        'light-surface-container-high': '#EAE6F4',
+        'light-surface-container-highest': '#E4E1EE',
+        'light-on-surface': '#1B1B24',
+        'light-surface-variant': '#E3E0F4',
+        'light-on-surface-variant': '#464555',
+        'light-outline': '#777587',
+        'light-outline-variant': '#C7C4D8',
+        'light-inverse-surface': '#302F39',
+        'light-inverse-on-surface': '#F3EFFC',
+        'light-inverse-primary': '#C3C0FF',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#C3C0FF',
+        'dark-on-primary': '#1D00A5',
+        'dark-primary-container': '#4F46E5',
+        'dark-on-primary-container': '#DAD7FF',
+        'dark-secondary': '#C3C0FF',
+        'dark-on-secondary': '#2A276A',
+        'dark-secondary-container': '#413F82',
+        'dark-on-secondary-container': '#B0AEF9',
+        'dark-tertiary': '#FFB695',
+        'dark-on-tertiary': '#571F00',
+        'dark-tertiary-container': '#A44100',
+        'dark-on-tertiary-container': '#FFD2BE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#13121B',
+        'dark-on-background': '#E4E1EE',
+        'dark-surface': '#13121B',
+        'dark-surface-dim': '#13121B',
+        'dark-surface-bright': '#393842',
+        'dark-surface-container-lowest': '#0E0D16',
+        'dark-surface-container-low': '#1B1B24',
+        'dark-surface-container': '#1F1F28',
+        'dark-surface-container-high': '#2A2933',
+        'dark-surface-container-highest': '#35343E',
+        'dark-on-surface': '#E4E1EE',
+        'dark-surface-variant': '#464555',
+        'dark-on-surface-variant': '#C7C4D8',
+        'dark-outline': '#918FA1',
+        'dark-outline-variant': '#464555',
+        'dark-inverse-surface': '#E4E1EE',
+        'dark-inverse-on-surface': '#302F39',
+        'dark-inverse-primary': '#4D44E3',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Top Navigation Shell -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant sticky top-0 z-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-6">
+          <a href="../dashboard/ProviderDashboard.html" class="flex items-center gap-2.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded">
+            <div class="w-7 h-7 rounded bg-light-primary-container flex items-center justify-center text-light-on-primary-container">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">hub</span>
+            </div>
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Prowider</span>
+          </a>
+
+          <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-1">
+            <a href="../request-service/CustomerEnquiry.html" class="px-3 py-1.5 rounded text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Request Service</span>
+            </a>
+            <a href="../dashboard/ProviderDashboard.html" aria-current="page" class="px-3 py-1.5 rounded bg-light-surface-container-low text-light-primary font-label text-label-lg">
+              <span data-design-text-token="label-lg">Provider Dashboard</span>
+            </a>
+            <a href="../test-tools/TestingPanel.html" class="px-3 py-1.5 rounded text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Test Tools</span>
+            </a>
+          </nav>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <span data-design-text-token="mono-sm" class="hidden sm:inline-flex items-center px-2.5 py-1 rounded bg-light-surface-container text-light-on-surface-variant font-mono text-mono-sm">/dashboard</span>
+          <a href="../admin-login/AdminLogin.html" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">lock</span>
+            <span data-design-text-token="label-md">Admin</span>
+          </a>
+        </div>
+      </div>
+      <!-- Mobile Nav Row -->
+      <nav aria-label="Mobile navigation" class="md:hidden border-t border-light-outline-variant px-4 py-2 flex items-center gap-2 overflow-x-auto">
+        <a href="../request-service/CustomerEnquiry.html" class="px-3 py-1 rounded text-light-on-surface-variant font-label text-label-md whitespace-nowrap">Request Service</a>
+        <a href="../dashboard/ProviderDashboard.html" aria-current="page" class="px-3 py-1 rounded bg-light-surface-container-low text-light-primary font-label text-label-md whitespace-nowrap">Dashboard</a>
+        <a href="../test-tools/TestingPanel.html" class="px-3 py-1 rounded text-light-on-surface-variant font-label text-label-md whitespace-nowrap">Test Tools</a>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col gap-8">
+
+      <!-- Page Header + Auto-update Indicator -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div class="flex flex-col gap-1">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Provider Dashboard</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Live lead distribution, monthly provider quotas, and subscription status across all 8 providers.</p>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded bg-light-surface-container-lowest border border-light-outline-variant">
+            <span class="w-2 h-2 rounded-full bg-success" aria-hidden="true"></span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">Auto-sync · 15s</span>
+          </div>
+          <button type="button" onclick="refreshSyncTime()" aria-label="Refresh dashboard" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">refresh</span>
+            <span data-design-text-token="label-md" id="last-sync-label">17:23:05</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Summary KPI Cards -->
+      <section aria-label="Lead summary metrics" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 items-stretch">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col justify-between gap-3">
+          <header class="flex items-center justify-between gap-2">
+            <h2 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Total Leads</h2>
+            <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">inbox</span>
+          </header>
+          <div class="flex items-center justify-between gap-2">
+            <p data-design-text-token="display-lg" class="font-display text-display-lg text-light-on-surface tabular-nums">64</p>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Dec 2026</span>
+          </div>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col justify-between gap-3">
+          <header class="flex items-center justify-between gap-2">
+            <h2 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Allocated Leads</h2>
+            <span class="material-symbols-outlined text-[18px] text-success" aria-hidden="true">check_circle</span>
+          </header>
+          <div class="flex items-center justify-between gap-2">
+            <p data-design-text-token="display-lg" class="font-display text-display-lg text-light-on-surface tabular-nums">58</p>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-success tabular-nums">90.6% rate</span>
+          </div>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col justify-between gap-3">
+          <header class="flex items-center justify-between gap-2">
+            <h2 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Pending Leads</h2>
+            <span class="material-symbols-outlined text-[18px] text-warning" aria-hidden="true">schedule</span>
+          </header>
+          <div class="flex items-center justify-between gap-2">
+            <p data-design-text-token="display-lg" class="font-display text-display-lg text-light-on-surface tabular-nums">6</p>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-warning">Awaiting quota</span>
+          </div>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col justify-between gap-3">
+          <header class="flex items-center justify-between gap-2">
+            <h2 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Available Quota</h2>
+            <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">donut_large</span>
+          </header>
+          <div class="flex items-center justify-between gap-2">
+            <p data-design-text-token="display-lg" class="font-display text-display-lg text-light-on-surface tabular-nums">22</p>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">of 80 monthly</span>
+          </div>
+        </article>
+      </section>
+
+      <!-- All 8 Providers Grid -->
+      <section aria-label="Providers overview" class="flex flex-col gap-4">
+        <div class="flex items-center justify-between gap-2">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Providers (8)</h2>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Monthly quota: 10 leads per provider</span>
+        </div>
+
+        <div id="providers-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 items-stretch">
+          <!-- Rendered by script for clean consistency across all 8 providers -->
+        </div>
+      </section>
+
+      <!-- Lead Table Section -->
+      <section aria-label="Lead distribution records" class="flex flex-col gap-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Recent Leads</h2>
+
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+            <!-- Search -->
+            <div class="relative flex items-center">
+              <span aria-hidden="true" class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none">search</span>
+              <input id="lead-search" type="search" oninput="filterLeads()" placeholder="Search customer, mobile, city..." aria-label="Search leads" class="w-full sm:w-64 pl-9 pr-3 py-1.5 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary-container focus:outline-none">
+            </div>
+
+            <!-- Service Filter -->
+            <select id="service-filter" onchange="filterLeads()" aria-label="Filter by service" class="px-3 py-1.5 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary-container focus:outline-none">
+              <option value="all">All Services</option>
+              <option value="Service 1">Service 1</option>
+              <option value="Service 2">Service 2</option>
+              <option value="Service 3">Service 3</option>
+            </select>
+          </div>
+        </div>
+
+        <div data-component-id="table-interactive" data-component-type="table" data-component-variant="interactive" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                <tr>
+                  <th scope="col" class="px-4 py-3 font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Customer</span></th>
+                  <th scope="col" class="px-4 py-3 font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Mobile</span></th>
+                  <th scope="col" class="px-4 py-3 font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">City</span></th>
+                  <th scope="col" class="px-4 py-3 font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Service</span></th>
+                  <th scope="col" class="px-4 py-3 font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Description</span></th>
+                  <th scope="col" class="px-4 py-3 font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Received Date</span></th>
+                  <th scope="col" class="px-4 py-3 font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Status</span></th>
+                </tr>
+              </thead>
+              <tbody id="leads-tbody" class="divide-y divide-light-outline-variant"></tbody>
+            </table>
+          </div>
+
+          <!-- Empty State -->
+          <div id="leads-empty" hidden class="px-6 py-12 flex flex-col items-center justify-center text-center gap-2">
+            <span class="material-symbols-outlined text-[28px] text-light-outline" aria-hidden="true">search_off</span>
+            <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">No matching leads found</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Try clearing your search query or switching the service filter.</p>
+            <button type="button" onclick="resetFilters()" class="mt-2 px-3 py-1.5 rounded bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-md text-light-on-surface hover:bg-light-surface-container-low">
+              <span data-design-text-token="label-md">Reset Filters</span>
+            </button>
+          </div>
+
+          <!-- Pagination Footer -->
+          <div class="px-4 py-3 border-t border-light-outline-variant bg-light-surface-container-lowest flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <span id="pagination-info" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Showing 1–6 of 12 leads</span>
+            <div class="flex items-center gap-2">
+              <button id="prev-page-btn" type="button" onclick="changePage(-1)" class="px-3 py-1.5 rounded bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-md text-light-on-surface hover:bg-light-surface-container-low disabled:opacity-50 disabled:cursor-not-allowed">
+                <span data-design-text-token="label-md">Previous</span>
+              </button>
+              <span id="page-num-label" data-design-text-token="label-md" class="px-2 font-label text-label-md text-light-on-surface-variant tabular-nums">Page 1 / 2</span>
+              <button id="next-page-btn" type="button" onclick="changePage(1)" class="px-3 py-1.5 rounded bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-md text-light-on-surface hover:bg-light-surface-container-low disabled:opacity-50 disabled:cursor-not-allowed">
+                <span data-design-text-token="label-md">Next</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    const providers = [
+      { name: "Apex Home Services", services: ["Service 1", "Service 2"], active: true, received: 8, quota: 10, payment: "Paid", subLabel: "Manage Plan" },
+      { name: "MetroCare Solutions", services: ["Service 1", "Service 3"], active: true, received: 10, quota: 10, payment: "Paid", subLabel: "Manage Plan" },
+      { name: "SwiftFix Technicians", services: ["Service 2", "Service 3"], active: true, received: 7, quota: 10, payment: "Paid", subLabel: "Manage Plan" },
+      { name: "UrbanGrid Repairs", services: ["Service 1"], active: true, received: 9, quota: 10, payment: "Paid", subLabel: "Manage Plan" },
+      { name: "PrimeLine Utilities", services: ["Service 1", "Service 2", "Service 3"], active: true, received: 6, quota: 10, payment: "Paid", subLabel: "Manage Plan" },
+      { name: "CrestView Maintenance", services: ["Service 2"], active: false, received: 5, quota: 10, payment: "Past Due", subLabel: "Pay & Activate" },
+      { name: "Veritas Field Ops", services: ["Service 3"], active: true, received: 10, quota: 10, payment: "Paid", subLabel: "Manage Plan" },
+      { name: "Horizon Service Co.", services: ["Service 1", "Service 2"], active: true, received: 3, quota: 10, payment: "Trial", subLabel: "Upgrade Plan" }
+    ];
+
+    const leads = [
+      { name: "Rohan Deshmukh", mobile: "+91 98201 44510", city: "Pune", service: "Service 1", desc: "Main distribution board tripping on load", date: "21 Dec 2026", status: "Allocated" },
+      { name: "Ananya Krishnan", mobile: "+91 98450 22194", city: "Bengaluru", service: "Service 2", desc: "Kitchen sink concealed pipe leakage", date: "21 Dec 2026", status: "Allocated" },
+      { name: "Vikramaditya Rao", mobile: "+91 99001 77320", city: "Hyderabad", service: "Service 3", desc: "2-ton split AC compressor inspection", date: "21 Dec 2026", status: "Pending" },
+      { name: "Meera Nair", mobile: "+91 97412 88015", city: "Kochi", service: "Service 1", desc: "3-phase inverter wiring setup for office", date: "20 Dec 2026", status: "Allocated" },
+      { name: "Siddharth Joshi", mobile: "+91 98114 30982", city: "Noida", service: "Service 2", desc: "Overhead tank pressure pump replacement", date: "20 Dec 2026", status: "Allocated" },
+      { name: "Kavita Kulkarni", mobile: "+91 98230 61209", city: "Mumbai", service: "Service 3", desc: "Ducted AC thermostat calibration", date: "20 Dec 2026", status: "Pending" },
+      { name: "Arjun Malhotra", mobile: "+91 98102 55419", city: "Gurugram", service: "Service 1", desc: "Earthing check and MCB panel upgrade", date: "19 Dec 2026", status: "Allocated" },
+      { name: "Priya Subramanian", mobile: "+91 98409 11238", city: "Chennai", service: "Service 2", desc: "Bathroom waterproofing & valve replacement", date: "19 Dec 2026", status: "Allocated" },
+      { name: "Nikhil Verma", mobile: "+91 99876 40122", city: "Jaipur", service: "Service 3", desc: "Commercial chiller annual maintenance", date: "19 Dec 2026", status: "Allocated" },
+      { name: "Deepika Sharma", mobile: "+91 98290 33104", city: "Ahmedabad", service: "Service 1", desc: "Smart meter wiring & surge protection", date: "18 Dec 2026", status: "Allocated" },
+      { name: "Karanveer Singh", mobile: "+91 98140 77891", city: "Chandigarh", service: "Service 2", desc: "Solar water heater inlet valve repair", date: "18 Dec 2026", status: "Allocated" },
+      { name: "Tanvi Bhatia", mobile: "+91 98712 65403", city: "Delhi", service: "Service 3", desc: "VRV indoor unit drainage cleaning", date: "18 Dec 2026", status: "Pending" }
+    ];
+
+    let currentPage = 1;
+    const pageSize = 6;
+    let filteredLeads = [...leads];
+
+    function renderProviders() {
+      const grid = document.getElementById('providers-grid');
+      grid.innerHTML = providers.map(p => {
+        const remaining = p.quota - p.received;
+        const pct = Math.round((p.received / p.quota) * 100);
+        const statusClass = p.active
+          ? (remaining === 0 ? 'bg-warning-container text-on-warning-container' : 'bg-success-container text-on-success-container')
+          : 'bg-light-error-container text-light-on-error-container';
+        const statusLabel = p.active ? (remaining === 0 ? 'Quota Full' : 'Active') : 'Paused';
+        const barColor = remaining === 0 ? 'bg-warning' : 'bg-light-primary-container';
+        const payClass = p.payment === 'Paid' ? 'text-success' : (p.payment === 'Past Due' ? 'text-light-error' : 'text-light-primary');
+        const btnClass = p.payment === 'Past Due'
+          ? 'bg-light-primary-container text-light-on-primary-container hover:bg-light-primary'
+          : 'bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low';
+
+        return `
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 flex flex-col justify-between gap-4">
+            <header class="flex items-start justify-between gap-2">
+              <div class="flex flex-col gap-1">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">${p.name}</h3>
+                <div class="flex flex-wrap gap-1">
+                  ${p.services.map(s => `<span data-design-text-token="label-sm" class="px-2 py-0.5 rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">${s}</span>`).join('')}
+                </div>
+              </div>
+              <span class="inline-flex items-center px-2 py-0.5 rounded-full font-label text-label-sm shrink-0 ${statusClass}">
+                <span data-design-text-token="label-sm">${statusLabel}</span>
+              </span>
+            </header>
+
+            <div class="flex flex-col gap-1.5">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Monthly Quota</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface tabular-nums">${p.received}/${p.quota} (${remaining} left)</span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+                <div class="h-full rounded-full ${barColor}" style="width: ${pct}%;"></div>
+              </div>
+            </div>
+
+            <footer class="flex items-center justify-between pt-3 border-t border-light-outline-variant gap-2">
+              <span data-design-text-token="label-md" class="font-label text-label-md ${payClass}">${p.payment}</span>
+              <button type="button" onclick="toggleSubscription('${p.name}')" class="px-2.5 py-1 rounded font-label text-label-sm transition-colors duration-state-change ${btnClass}">
+                <span data-design-text-token="label-sm">${p.subLabel}</span>
+              </button>
+            </footer>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function toggleSubscription(name) {
+      const p = providers.find(item => item.name === name);
+      if (p && p.payment === 'Past Due') {
+        p.payment = 'Paid';
+        p.active = true;
+        p.subLabel = 'Manage Plan';
+        renderProviders();
+      }
+    }
+
+    function filterLeads() {
+      const q = document.getElementById('lead-search').value.trim().toLowerCase();
+      const svc = document.getElementById('service-filter').value;
+      filteredLeads = leads.filter(l => {
+        const matchesSvc = svc === 'all' || l.service === svc;
+        const matchesQ = !q || l.name.toLowerCase().includes(q) || l.mobile.toLowerCase().includes(q) || l.city.toLowerCase().includes(q) || l.desc.toLowerCase().includes(q);
+        return matchesSvc && matchesQ;
+      });
+      currentPage = 1;
+      renderLeads();
+    }
+
+    function resetFilters() {
+      document.getElementById('lead-search').value = '';
+      document.getElementById('service-filter').value = 'all';
+      filterLeads();
+    }
+
+    function changePage(delta) {
+      const totalPages = Math.max(1, Math.ceil(filteredLeads.length / pageSize));
+      currentPage = Math.min(totalPages, Math.max(1, currentPage + delta));
+      renderLeads();
+    }
+
+    function renderLeads() {
+      const tbody = document.getElementById('leads-tbody');
+      const emptyEl = document.getElementById('leads-empty');
+      const total = filteredLeads.length;
+      const totalPages = Math.max(1, Math.ceil(total / pageSize));
+      const start = (currentPage - 1) * pageSize;
+      const slice = filteredLeads.slice(start, start + pageSize);
+
+      if (total === 0) {
+        tbody.innerHTML = '';
+        emptyEl.hidden = false;
+        document.getElementById('pagination-info').textContent = 'Showing 0 leads';
+      } else {
+        emptyEl.hidden = true;
+        tbody.innerHTML = slice.map(l => {
+          const badgeClass = l.status === 'Allocated'
+            ? 'bg-success-container text-on-success-container'
+            : 'bg-warning-container text-on-warning-container';
+          return `
+            <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <td class="px-4 py-3 font-title text-title-md text-light-on-surface whitespace-nowrap">${l.name}</td>
+              <td class="px-4 py-3 font-mono text-mono-sm text-light-on-surface-variant tabular-nums whitespace-nowrap">${l.mobile}</td>
+              <td class="px-4 py-3 font-body text-body-md text-light-on-surface whitespace-nowrap">${l.city}</td>
+              <td class="px-4 py-3 font-body text-body-md text-light-on-surface whitespace-nowrap">${l.service}</td>
+              <td class="px-4 py-3 font-body text-body-sm text-light-on-surface-variant max-w-xs">${l.desc}</td>
+              <td class="px-4 py-3 font-mono text-mono-sm text-light-on-surface-variant tabular-nums whitespace-nowrap">${l.date}</td>
+              <td class="px-4 py-3 whitespace-nowrap">
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full font-label text-label-sm ${badgeClass}">${l.status}</span>
+              </td>
+            </tr>
+          `;
+        }).join('');
+        document.getElementById('pagination-info').textContent = `Showing ${start + 1}–${Math.min(start + pageSize, total)} of ${total} leads`;
+      }
+
+      document.getElementById('page-num-label').textContent = `Page ${currentPage} / ${totalPages}`;
+      document.getElementById('prev-page-btn').disabled = currentPage <= 1;
+      document.getElementById('next-page-btn').disabled = currentPage >= totalPages;
+    }
+
+    function refreshSyncTime() {
+      const now = new Date();
+      document.getElementById('last-sync-label').textContent = now.toTimeString().slice(0, 8);
+    }
+
+    renderProviders();
+    renderLeads();
+  </script>
+
+
+</body></html>

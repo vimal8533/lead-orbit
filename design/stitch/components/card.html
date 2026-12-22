@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Card — Prowider Design System</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body p-8 max-w-5xl mx-auto">
+
+  <header class="mb-12 border-b border-light-outline-variant pb-6">
+    <h1 class="font-headline text-headline-lg text-light-on-surface mb-2" data-design-text-token="headline-lg">Card</h1>
+    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+      Hairline-bordered containers for top-level KPI summary metrics and provider quota/subscription cards.
+    </p>
+  </header>
+
+  <section class="mb-12">
+    <h2 class="font-headline text-headline-md text-light-on-surface mb-2" data-design-text-token="headline-md">outlined (metric &amp; provider cards)</h2>
+    <p class="font-body text-body-sm text-light-on-surface-variant mb-6" data-design-text-token="body-sm">
+      Use outlined cards with subtle 1px borders and white surface-container-lowest fill for summary KPIs and provider quota status.
+    </p>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
+      <!-- COMPONENT: card-elevated -->
+      <article
+        data-component-id="card-elevated"
+        data-component-type="card"
+        data-component-variant="outlined"
+        class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col justify-between gap-3"
+      >
+        <header class="flex items-center justify-between gap-2">
+          <h3 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Total Leads</h3>
+          <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">inbox</span>
+        </header>
+        <div class="flex items-baseline justify-between gap-2">
+          <p data-design-text-token="display-lg" class="font-display text-display-lg text-light-on-surface tabular-nums">64</p>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">This month</span>
+        </div>
+      </article>
+
+      <!-- COMPONENT: card-action -->
+      <article
+        data-component-id="card-action"
+        data-component-type="card"
+        data-component-variant="action"
+        class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col justify-between gap-4"
+      >
+        <header class="flex items-start justify-between gap-2">
+          <div>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Apex Plumbing Co.</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Service 1, Service 2</p>
+          </div>
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+            <span data-design-text-token="label-sm">Active</span>
+          </span>
+        </header>
+        <div class="flex flex-col gap-2">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Monthly Quota</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface tabular-nums">8 / 10 received (2 left)</span>
+          </div>
+          <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+            <div class="h-full bg-light-primary-container rounded-full" style="width: 80%;"></div>
+          </div>
+        </div>
+        <footer class="flex items-center justify-between pt-3 border-t border-light-outline-variant gap-2">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-success">Paid · Active</span>
+          <button type="button" class="px-3 py-1.5 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low">
+            <span data-design-text-token="label-md">Manage Plan</span>
+          </button>
+        </footer>
+      </article>
+    </div>
+  </section>
+
+</body>
+</html>

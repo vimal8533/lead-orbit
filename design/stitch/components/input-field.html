@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Input Field — Prowider Design System</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body p-8 max-w-5xl mx-auto">
+
+  <header class="mb-12 border-b border-light-outline-variant pb-6">
+    <h1 class="font-headline text-headline-lg text-light-on-surface mb-2" data-design-text-token="headline-lg">Input Field</h1>
+    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+      Accessible form inputs, selects, search bars, and validation error states for customer enquiries and dashboard filtering.
+    </p>
+  </header>
+
+  <section class="mb-12">
+    <h2 class="font-headline text-headline-md text-light-on-surface mb-2" data-design-text-token="headline-md">text &amp; validation error</h2>
+    <p class="font-body text-body-sm text-light-on-surface-variant mb-6" data-design-text-token="body-sm">
+      Standard labeled input for names, cities, and mobile numbers, shown beside its validation error state.
+    </p>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-3xl">
+      <!-- COMPONENT: input-field-text -->
+      <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Customer Name</span>
+        <input
+          type="text"
+          placeholder="e.g. Aarav Mehta"
+          aria-describedby="input-field-text-1-hint"
+          class="w-full px-3 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary-container focus:outline-none transition-colors duration-state-change"
+        >
+        <span id="input-field-text-1-hint" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Full name of the person requesting service</span>
+      </label>
+
+      <!-- COMPONENT: input-field-error -->
+      <label data-component-id="input-field-error" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Mobile Number</span>
+        <input
+          type="tel"
+          inputmode="numeric"
+          value="98201"
+          aria-invalid="true"
+          aria-describedby="input-text-1-error"
+          class="w-full px-3 py-2 rounded bg-light-surface-container-lowest border border-light-error text-light-on-surface font-body text-body-md focus:border-light-error focus:ring-2 focus:ring-light-error focus:outline-none"
+        >
+        <span id="input-text-1-error" role="alert" data-design-text-token="body-sm" class="font-body text-body-sm text-light-error flex items-center gap-1">
+          <span class="material-symbols-outlined text-[15px]" aria-hidden="true">error</span>
+          <span>Enter a valid 10-digit mobile number.</span>
+        </span>
+      </label>
+    </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="font-headline text-headline-md text-light-on-surface mb-2" data-design-text-token="headline-md">with-icon (search)</h2>
+    <p class="font-body text-body-sm text-light-on-surface-variant mb-6" data-design-text-token="body-sm">
+      Use for searching leads in the Provider Dashboard or password entry in Admin Login.
+    </p>
+    <div class="max-w-md">
+      <!-- COMPONENT: input-field-icon -->
+      <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Search Leads</span>
+        <div class="relative flex items-center">
+          <span aria-hidden="true" class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none">search</span>
+          <input
+            type="search"
+            placeholder="Search by customer, mobile, or city..."
+            class="w-full pl-9 pr-3 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary-container focus:outline-none transition-colors duration-state-change"
+          >
+        </div>
+      </label>
+    </div>
+  </section>
+
+</body>
+</html>
