@@ -89,7 +89,6 @@ export default function ProviderDashboardClient() {
         setDashboardData(result.data);
         setApiError(null);
       } else {
-        setDashboardData(null);
         setApiError(result.message);
       }
       setLastSyncedAt(new Date().toTimeString().slice(0, 8));
@@ -300,7 +299,7 @@ export default function ProviderDashboardClient() {
           </span>
           <div className="flex-1 flex flex-col gap-1 min-w-0">
             <h2 className="font-title text-title-md text-on-warning-container">
-              Backend integration pending
+              Unable to refresh dashboard
             </h2>
             <p className="font-body text-body-sm text-on-warning-container break-words">
               {apiError}

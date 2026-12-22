@@ -6,7 +6,11 @@ import { LeadAssignment } from "@/models/LeadAssignment";
 import { Payment } from "@/models/Payment";
 import { Provider } from "@/models/Provider";
 import { ProviderQuota } from "@/models/ProviderQuota";
+import { Service } from "@/models/Service";
 import { Subscription } from "@/models/Subscription";
+
+// Ensure referenced Mongoose models are registered on serverless cold starts
+void Service;
 
 export const dynamic = "force-dynamic";
 

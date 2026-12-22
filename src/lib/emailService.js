@@ -1,6 +1,16 @@
 import nodemailer from "nodemailer";
 import { connectToDatabase } from "@/lib/mongodb";
+import { Lead } from "@/models/Lead";
+import { LeadAssignment } from "@/models/LeadAssignment";
 import { Notification } from "@/models/Notification";
+import { Provider } from "@/models/Provider";
+import { Service } from "@/models/Service";
+
+// Ensure referenced Mongoose models are registered on serverless cold starts
+void Lead;
+void LeadAssignment;
+void Provider;
+void Service;
 
 function createSmtpTransport() {
   const host = process.env.SMTP_HOST;
