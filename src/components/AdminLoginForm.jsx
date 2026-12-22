@@ -160,7 +160,7 @@ export default function AdminLoginForm() {
           <span>Back to Dashboard</span>
         </Link>
         <span className="font-mono text-mono-sm text-light-on-surface-variant">
-          Auth Pending
+          Protected Route
         </span>
       </div>
     </form>

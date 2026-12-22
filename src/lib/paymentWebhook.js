@@ -100,6 +100,16 @@ export async function processPaymentWebhook(payload) {
         return;
       }
 
+      if (payload?.expectedProviderId && String(payment.provider) !== String(payload.expectedProviderId)) {
+        outcome = {
+          ok: false,
+          httpStatus: 400,
+          status: "provider_mismatch",
+          message: `Payment ${paymentReference} does not belong to the selected provider.`,
+        };
+        return;
+      }
+
       // Idempotency check 2: payment already succeeded (even with a different eventId)
       if (payment.status === "succeeded" && eventStatus === "succeeded") {
         await PaymentEvent.create(

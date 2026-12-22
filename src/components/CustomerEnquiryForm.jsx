@@ -326,7 +326,7 @@ export default function CustomerEnquiryForm() {
         {/* Form Footer & Submit Button */}
         <div className="pt-4 border-t border-light-outline-variant flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <span className="font-body text-body-sm text-light-on-surface-variant">
-            Backend integration pending: submits to{" "}
+            Allocated to 3 eligible providers via{" "}
             <code className="font-mono text-mono-sm">POST /api/leads</code>.
           </span>
 

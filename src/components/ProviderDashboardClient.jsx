@@ -1,10 +1,10 @@
 "use client";
 
+import dynamic from "next/dynamic";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   Button,
   Card,
-  DataTable,
   InputField,
   LoadingSpinner,
   SelectField,
@@ -14,6 +14,16 @@ import {
   fetchDashboardData,
   requestProviderSubscription,
 } from "@/services/dashboardService";
+
+const DataTable = dynamic(() => import("@/components/DataTable"), {
+  loading: () => (
+    <div className="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-3">
+      <div className="h-5 w-40 rounded bg-light-surface-container-high animate-pulse" />
+      <div className="h-10 w-full rounded bg-light-surface-container-high animate-pulse" />
+      <div className="h-10 w-full rounded bg-light-surface-container-high animate-pulse" />
+    </div>
+  ),
+});
 
 const POLL_INTERVAL_MS = 3000;
 const PAGE_SIZE = 6;
@@ -152,6 +162,7 @@ export default function ProviderDashboardClient() {
           typeof matched?.receivedCount === "number" ? matched.receivedCount : null,
         active: typeof matched?.active === "boolean" ? matched.active : null,
         subscriptionStatus: matched?.subscriptionStatus || null,
+        pendingPaymentReference: matched?.pendingPaymentReference || null,
       };
     });
   }, [dashboardData]);
@@ -512,6 +523,23 @@ export default function ProviderDashboardClient() {
                       style={{ width: `${pct}%` }}
                     />
                   </div>
+                  {provider.pendingPaymentReference ? (
+                    <div className="flex items-center justify-between gap-2 pt-1">
+                      <span className="font-mono text-mono-sm text-light-on-surface-variant truncate">
+                        {provider.pendingPaymentReference}
+                      </span>
+                      <button
+                        type="button"
+                        onClick={() =>
+                          navigator.clipboard?.writeText(provider.pendingPaymentReference)
+                        }
+                        aria-label={`Copy payment reference ${provider.pendingPaymentReference}`}
+                        className="shrink-0 font-label text-label-sm text-light-primary hover:underline"
+                      >
+                        Copy
+                      </button>
+                    </div>
+                  ) : null}
                 </div>
 
                 <footer className="flex items-center justify-between pt-3 border-t border-light-outline-variant gap-2">

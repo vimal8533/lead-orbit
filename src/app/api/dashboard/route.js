@@ -3,6 +3,7 @@ import { getCurrentQuotaPeriod } from "@/lib/leadAllocation";
 import { connectToDatabase } from "@/lib/mongodb";
 import { Lead } from "@/models/Lead";
 import { LeadAssignment } from "@/models/LeadAssignment";
+import { Payment } from "@/models/Payment";
 import { Provider } from "@/models/Provider";
 import { ProviderQuota } from "@/models/ProviderQuota";
 import { Subscription } from "@/models/Subscription";
@@ -18,6 +19,7 @@ export async function GET() {
       providerDocs,
       quotaDocs,
       subscriptionDocs,
+      pendingPayments,
       totalEnquiries,
       allocatedEnquiries,
       pendingEnquiries,
@@ -27,6 +29,7 @@ export async function GET() {
       Provider.find().populate("services", "name code").sort({ code: 1 }).lean(),
       ProviderQuota.find({ period }).lean(),
       Subscription.find().sort({ createdAt: -1 }).lean(),
+      Payment.find({ status: "pending" }).sort({ createdAt: -1 }).lean(),
       Lead.countDocuments(),
       Lead.countDocuments({ allocationStatus: "allocated" }),
       Lead.countDocuments({ allocationStatus: "pending" }),
@@ -41,6 +44,14 @@ export async function GET() {
         .limit(100)
         .lean(),
     ]);
+
+    const pendingPaymentByProvider = new Map();
+    for (const pay of pendingPayments) {
+      const key = String(pay.provider);
+      if (!pendingPaymentByProvider.has(key)) {
+        pendingPaymentByProvider.set(key, pay.paymentReference);
+      }
+    }
 
     const quotaByProvider = new Map(
       quotaDocs.map((q) => [String(q.provider), q])
@@ -73,6 +84,7 @@ export async function GET() {
         remainingQuota: remaining,
         active: Boolean(p.isActive),
         subscriptionStatus: sub?.status || "none",
+        pendingPaymentReference: pendingPaymentByProvider.get(String(p._id)) || null,
       };
     });
 

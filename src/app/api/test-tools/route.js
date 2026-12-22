@@ -135,7 +135,12 @@ export async function POST(request) {
           ? `evt_dup_${paymentReference}`
           : `evt_${crypto.randomBytes(5).toString("hex")}`;
 
-      const payload = { eventId, paymentReference, status: eventStatus };
+      const payload = {
+        eventId,
+        paymentReference,
+        status: eventStatus,
+        expectedProviderId: String(provider._id),
+      };
       const rawBody = JSON.stringify(payload);
       const secret = process.env.WEBHOOK_SECRET;
 

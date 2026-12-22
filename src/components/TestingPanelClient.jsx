@@ -1,11 +1,11 @@
 "use client";
 
+import dynamic from "next/dynamic";
 import { useCallback, useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import {
   Button,
   Card,
-  DataTable,
   InputField,
   SelectField,
   StatusBadge,
@@ -18,6 +18,16 @@ import {
   runLeadGenerationTest,
   runPaymentWebhookTest,
 } from "@/services/testToolsService";
+
+const DataTable = dynamic(() => import("@/components/DataTable"), {
+  loading: () => (
+    <div className="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-3">
+      <div className="h-5 w-40 rounded bg-light-surface-container-high animate-pulse" />
+      <div className="h-10 w-full rounded bg-light-surface-container-high animate-pulse" />
+      <div className="h-10 w-full rounded bg-light-surface-container-high animate-pulse" />
+    </div>
+  ),
+});
 
 const SERVICE_OPTIONS = [
   { value: "Service 1", label: "Service 1" },

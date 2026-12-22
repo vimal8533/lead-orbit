@@ -10,9 +10,10 @@ export async function POST(request) {
     }
 
     const summary = await retryEmailNotifications();
+    const hasFailure = !summary.smtpConfigured || (summary.failed > 0 && summary.sent === 0);
     return NextResponse.json(
       {
-        ok: true,
+        ok: !hasFailure,
         summary,
         message: summary.smtpConfigured
           ? `Checked ${summary.checked} notifications: ${summary.sent} sent, ${summary.failed} failed.`
