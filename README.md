@@ -2,6 +2,15 @@
 
 LeadOrbit is a full-stack B2B lead generation, automated distribution, quota tracking, and provider subscription platform built with **Next.js 15 (App Router)**, **React 19**, **Tailwind CSS v4**, and **MongoDB Atlas (Mongoose)**.
 
+**Live Deployment:** https://lead-orbit-pearl.vercel.app
+
+### Admin Testing Panel
+
+- Admin Login: https://lead-orbit-pearl.vercel.app/admin/login
+- Demo Password: `Admin@12345`
+
+The admin panel allows evaluators to test lead generation, payment webhooks, quota management and retry functionality.
+
 ---
 
 ## Features
